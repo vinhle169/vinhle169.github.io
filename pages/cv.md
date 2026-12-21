@@ -21,7 +21,7 @@ My track record of successful projects, coupled with my commitment to staying cu
   - Thesis title: Neuron Image Segmentation via Colorization
     - Advised by: Professor Ernest Fraenkel 
 
-* _**Massachusetts Institute of Technology(MIT)**_, Cambridge MA , &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; **May 2023**
+* _**Massachusetts Institute of Technology(MIT)**_, Cambridge MA , &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; &ensp; **May 2022**
   - Bachelor of Science, [Computation and Cognition](https://catalog.mit.edu/interdisciplinary/undergraduate-programs/degrees/computation-cognition/), GPA: 4.7 <br>  
 
 ## <u>Related Experience</u> <br>

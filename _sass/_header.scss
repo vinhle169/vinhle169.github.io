@@ -28,7 +28,6 @@ body {
       text-decoration: none;
       font-size: rem(32px);
       position: relative;
-      outline: 0;
     }
 
     svg {
@@ -55,6 +54,20 @@ body {
     opacity: 0.3;
   }
 
+  #menu,
+  .dosearch {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  #menu {
+    float: left;
+  }
+
   .icon-menu {
     float: left;
     cursor: pointer;
@@ -72,7 +85,6 @@ body {
     float: right;
     width: rem(30px);
     height: rem(30px);
-    cursor: pointer;
     margin: 0;
     @include media(">=sm") {
       margin: 0 rem(20px) 0 0;
