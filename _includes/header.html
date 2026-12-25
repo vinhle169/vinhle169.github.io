@@ -1,7 +1,7 @@
 <header class="bar-header">
-    <a id="menu" role="button">
-        <svg id="open" class="icon-menu"><use xlink:href="#icon-menu"></use></svg>
-    </a>
+    <button id="menu" type="button" aria-label="Menu" aria-controls="sidebar" aria-expanded="false">
+        <svg id="open" class="icon-menu" aria-hidden="true"><use xlink:href="#icon-menu"></use></svg>
+    </button>
     <h1 class="logo">
         <a href="{{ site.baseurl }}/">
             {% if site.use_logo %}
@@ -11,9 +11,9 @@
             {% endif %}
         </a>
     </h1>
-    <a id="search" class="dosearch" role="button">
-        <svg class="icon-search"><use xlink:href="#icon-search"></use></svg>
-    </a>
+    <button id="search" class="dosearch" type="button" aria-label="Search" aria-expanded="false">
+        <svg class="icon-search" aria-hidden="true"><use xlink:href="#icon-search"></use></svg>
+    </button>
     {% if site.show_get_theme_btn %}
         <a href="https://github.com/vinhle169/vinhle169.github.io/" class="get-theme" role="button">
             like what you see? repo here!

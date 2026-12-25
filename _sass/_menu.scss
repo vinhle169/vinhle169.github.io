@@ -10,6 +10,17 @@ body.has-push-menu .progress-bar {
   transition: all 0.3s ease;
 }
 
+// Hide the closed menu from keyboard and screen reader users too
+body.has-push-menu aside.sidebar {
+  visibility: hidden;
+  transition: left 0.3s ease, visibility 0s 0.3s;
+
+  &.open {
+    visibility: visible;
+    transition: left 0.3s ease, visibility 0s;
+  }
+}
+
 body.has-push-menu {
   overflow-x: hidden;
   position: relative;
